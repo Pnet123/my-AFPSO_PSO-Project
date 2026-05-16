@@ -1,0 +1,4 @@
+Problem,Dimension,Max Iter,Std Best,Fuzzy Best,Improvement %,Std Conv Iter,Fuzzy Conv Iter,Std Diversity,Fuzzy Diversity
+beam_design,5,100,0.0000,0.0000,0.00,40,53,4.6159,16.3819
+rastrigin,10,200,30.1191,20.3281,32.51,163,87,0.0000,0.0000
+sphere,20,500,1.5718,0.0414,97.37,137,217,0.0000,0.0000

@@ -1,0 +1,22 @@
+{
+  "sphere_D2_I50": {
+    "problem_type": "sphere",
+    "dimensions": 2,
+    "max_iterations": 50,
+    "statistics": {
+      "standard": {
+        "mean": 0.0015334685053780494,
+        "std": 0.0015709106973665564,
+        "median": 0.0007695074893126532,
+        "iqr": 0.0015166714637535254
+      },
+      "fuzzy": {
+        "mean": 0.0003471993585626344,
+        "std": 0.00038734110321568435,
+        "median": 0.0002758607201136966,
+        "iqr": 0.00020197329467098535
+      },
+      "wilcoxon_test": {
+        "statistic": 17.0,
+        "p_value": 0.0010188290449538871,
+        "significant": 
